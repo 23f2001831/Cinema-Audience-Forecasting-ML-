@@ -206,15 +206,9 @@ Contributions are welcome. Please:
 
 ---
 
-## License
-
-This project is released under the MIT License. See `LICENSE` for details.
-
----
-
 ## Contact
 
-Maintainer: `<your-name>` — replace with your GitHub handle or email.
+Maintainer: `Kirandwip` — replace with your GitHub handle or email.
 
 Happy forecasting!
 
