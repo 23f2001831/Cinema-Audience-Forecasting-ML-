@@ -2,6 +2,7 @@
 
 **Short description** End-to-end machine learning forecasting project featuring data cleaning, exploratory analysis, and advanced cyclical time-feature engineering. Includes training and tuning of multiple models—Linear Regression, Random Forest, XGBoost, and LightGBM—with visualization and model comparison.
 
+Kaggle Competition Link :  https://www.kaggle.com/competitions/Cinema_Audience_Forecasting_challenge
 ---
 
 ## Table of Contents
@@ -166,49 +167,4 @@ The notebook includes plots for:
 - Feature importance for the chosen model
 - Residual analysis
 
-Screenshots or saved plots can be stored in `notebook/figures/`.
-
----
-
-## Saving & Loading Models
-
-Save the final trained model (example using `joblib`):
-
-```python
-import joblib
-joblib.dump(best_model, 'models/final_lgbm_model.pkl')
-
-# Load later
-model = joblib.load('models/final_lgbm_model.pkl')
-```
-
----
-
-## Tips for Extension / Deployment
-
-- Wrap preprocessing and model predict steps into a single `predict()` function
-- Create a small Flask/FastAPI app for serving predictions
-- Containerize using Docker for reproducible deployments
-- Add CI to run basic tests on notebooks and scripts
-- Use MLflow or Weights & Biases for experiment tracking
-
----
-
-## Contributing
-
-Contributions are welcome. Please:
-
-1. Fork the repo
-2. Create a feature branch (`git checkout -b feature/name`)
-3. Commit changes (`git commit -m 'Add feature'`)
-4. Push (`git push origin feature/name`)
-5. Open a Pull Request
-
----
-
-## Contact
-
-Maintainer: `Kirandwip` — replace with your GitHub handle or email.
-
-Happy forecasting!
 
